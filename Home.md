@@ -4,7 +4,7 @@
 
 
 ## What do you need ##
-  * **October 2012** version of LAMMPS: http://awsemmd.googlecode.com/files/lammps-9Oct12.tar.gz
+  * **October 2012** version of LAMMPS: https://github.com/adavtyan/awsemmd/releases/download/9OCT12/lammps-9Oct12.tar.gz
   * FFTW 2.1.5: http://www.fftw.org/fftw-2.1.5.tar.gz
   * AWSEM code (see Source->Checkout)
 
