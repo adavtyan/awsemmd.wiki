@@ -1,4 +1,4 @@
-
+# Getting started
 
 # Building LAMMPS with AWSEM #
 
