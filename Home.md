@@ -1,6 +1,6 @@
 # Getting started
 
-# Building LAMMPS with AWSEM #
+## Building LAMMPS with AWSEM #
 
 
 ## What do you need ##
@@ -24,7 +24,7 @@ For more information on LAMMPS compilation and inclusion of optional packages se
 http://lammps.sandia.gov/doc/Section_start.html#start_2
 
 
-# Generating project #
+## Generating project #
 
 
 The easiest way to generate a LAMMPS-AWSEM project is to do that using a pdb file which contains the structure of interest. You will need to have python and biopython installed on your computer.
@@ -43,7 +43,7 @@ You can modify the _.in_ according your needs. To learn more about the commands 
 http://lammps.sandia.gov/doc/Section_commands.html
 
 
-# Running simulations #
+## Running simulations #
 
 To run a simulation you will also need several parameter files. Most of those files you can find in awsemmd/parameters/ directory. Bellow is a short description of the files located there
   * **fix\_backbone\_coeff.data** - main parameter file for AWSEM potential. Each term has its own section within _fix\_backbone\_coeff.data_ entitled with a term name enclosed in `[]` brackets. To switch any of the terms off put a "-" after `[]` brackets (or alternat its title in any other way). `[Epsilon]` and `[ABC]` sections must be always on. `[Epsilon]` sets general energy scale of AWSEM potential. `[ABC]` coefficients are used to calculate the positions of implicit backbone atoms from CA and O coordinates.
