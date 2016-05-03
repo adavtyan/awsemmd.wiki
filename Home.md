@@ -5,7 +5,7 @@
 
 ## What do you need ##
   * The latest version of LAMMPS: http://lammps.sandia.gov/download.html
-  * AWSEM code (see Source->Checkout)
+  * AWSEM code (git clone https://github.com/adavtyan/awsemmd)
 
 
 ## Step by step guide ##
