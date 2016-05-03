@@ -5,17 +5,12 @@
 
 ## What do you need ##
   * The latest version of LAMMPS: http://lammps.sandia.gov/download.html
-  * FFTW 2.1.5: http://www.fftw.org/fftw-2.1.5.tar.gz
   * AWSEM code (see Source->Checkout)
 
 
 ## Step by step guide ##
-  * Download and unzip FFTW 2.1.5
-  * Install FFTW 2.1.5 somewhere locally using `./conﬁgure --preﬁx=/your_home_directory/local; make; make install`
   * Download and unzip LAMMPS source code
   * Copy all _.cpp_ and _.h_ file from awsemmd directory to LAMMPS\_DIR/src/
-  * Go to LAMMPSDIR/src/STUBS/ and execute make command to compile a dummy MPI library
-  * Copy awsemmd/Makefiles/Makefile.serial file to LAMMPS\_DIR/src/MAKE/ and adjust the paths according to FFTW installation above
   * Go back to LAMMPS\_DIR/src/ directory and execute `make clean-all; make serial`
   * If everything goes well, you must find lmp\_serial executable in src directory.
 See the list of known issues [here](Possible_Issues#.md).
