@@ -2,11 +2,11 @@
 
 # Introduction #
 
-AWSEM employes experimentally available knowledge of resolved structures to bias local interactions in a protein. One particular way to do it is to use short (with length of 9 or shorter) overlapping fragments called memories. Those memories can be chosen based on sequence similarity or any other desirable criterion.
+AWSEM employs experimentally available knowledge of resolved structures to bias local in sequence interactions in a protein. One particular way to do this is to use short (with length of 9 or shorter) overlapping fragments called memories. Those memories can be chosen based on sequence similarity or any other desirable criterion such as existence of a known homologs. 
 
-The corresponding energy term is called Fragment Memory. To include Fragment Memory term in your simulations you will first need to generate a Fragment Library for each protein of interest.
+The corresponding energy term is called Fragment Memory. To include the Fragment Memory term in your simulations you will first need to generate a Fragment Library for each protein of interest.
 
-This document explains how to generate Fragment Library based on sequence alignment method using python tools located in frag\_mem\_tools directory, and how to use Fragment Memory term.
+This document explains how to generate a Fragment Library based on the sequence alignment method using python tools located in frag\_mem\_tools directory, and how to use the Fragment Memory term.
 
 # Generating Fragment Library #
 
@@ -45,7 +45,7 @@ python prepFragsLAMW_index.py database-prefix target_sequence.fasta n_mem homolo
 where n\_mem sets the desirable number of memories per position (typically 20). If homologs\_excluded flag is 1, all sequence homologs will be excluded from the search.
 
 ## Running simulations ##
-The scripts mentioned above will generate a _fragsLAMW.mem_ file which contains `[Memories]` section with one line description of memories found.
+The scripts mentioned above will generate a _fragsLAMW.mem_ file which contains `[Memories]` section with a one line description of memories found.
 ```
 [Memories]
 ./fraglib/3c3pa.gro 1 78 6 1
@@ -71,4 +71,4 @@ To include Fragment Memory term in your simulations
   * substitute the name of the mem file
   * make sure you have the desired gamma file and a right strength for the term (the first parameter in the section, typically 0.02 in case of 20 memories per position)
 
-The difference between `[Fragment_Memory]` and `[Fragment_Memory_Table]` is that the later one uses precomputed tables for routine energy and force computations and is much faster compared to `[Fragment_Memory]`. The last line under `[Fragment_Memory_Table]` sets table range (`r0`, `rn`) and grid step (`dr`).
+The difference between `[Fragment_Memory]` and `[Fragment_Memory_Table]` is that the latter one uses precomputed tables for routine energy and force computations and is much faster compared to `[Fragment_Memory]`. The last line under `[Fragment_Memory_Table]` sets the table range (`r0`, `rn`) and grid step (`dr`).
