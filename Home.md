@@ -22,15 +22,15 @@ http://lammps.sandia.gov/doc/Section_start.html#start_2
 ## Generating project #
 
 
-The easiest way to generate a LAMMPS-AWSEM project is to do that using a pdb file which contains the structure of interest. You will need to have python and biopython installed on your computer.
+The easiest way to generate a LAMMPS-AWSEM project is to do that using a pdb file which contains your structure of interest. You will need to have python and biopython installed on your computer.
   * First of all go to awsemmd/create\_project\_tool/ and execute _install\_tools.sh_ script. This will copy all necessary scripts in /your\_home\_directory/opt/script/.
   * Add /your\_home\_directory/opt/script/ to PATH variable (call _echo $PATH_ to make sure that you did it right)
   * Copy lmp\_serial and the pdb file to a same directory
   * From that directory call _PdbCoords2Lammps.sh pdb\_id project\_name_
 
 After this you should find the following files in your simulation (current) directory
-  1. _data._ file which contains atom and bond description
-  1. _.seq_ file with protein sequance
+  1. _data._ file which contains atom and bond descriptions
+  1. _.seq_ file with protein sequence
   1. _.coord_ with all atom backbone description and which is not needed for LAMMPS-AWSEM simulations
   1. _.in_ which contains an input script
 
@@ -41,13 +41,13 @@ http://lammps.sandia.gov/doc/Section_commands.html
 ## Running simulations #
 
 To run a simulation you will also need several parameter files. Most of those files you can find in awsemmd/parameters/ directory. Bellow is a short description of the files located there
-  * **fix\_backbone\_coeff.data** - main parameter file for AWSEM potential. Each term has its own section within _fix\_backbone\_coeff.data_ entitled with a term name enclosed in `[]` brackets. To switch any of the terms off put a "-" after `[]` brackets (or alternat its title in any other way). `[Epsilon]` and `[ABC]` sections must be always on. `[Epsilon]` sets general energy scale of AWSEM potential. `[ABC]` coefficients are used to calculate the positions of implicit backbone atoms from CA and O coordinates.
+  * **fix\_backbone\_coeff.data** - the main parameter file for AWSEM potential. Each term has its own section within _fix\_backbone\_coeff.data_ entitled with a term name enclosed in `[]` brackets. To switch any of the terms off put a "-" after `[]` brackets (or alternat its title in any other way). `[Epsilon]` and `[ABC]` sections must be always on. `[Epsilon]` sets the general energy scale of AWSEM potential. `[ABC]` coefficients are used to calculate the positions of implicit backbone atoms from CA and O coordinates.
   * **gamma.dat** - contains gamma parameters for direct or protein/water mediated potential (`[Water]`)
   * **burial\_gamma.dat** - contains gammas for burial potential
   * **para\_one, para\_HB, anti\_one, anti\_HB, anti\_NHB** - coefficients for beta hydrogen bonding potential (`[Dssp_Hdrgn]`)
   * **amh-go.gamma** - example of gamma file used by AMH-Go term
   * **uniform.gamma, alpha.gamma** - sample gamma files for Fragment Memory term
 
-You may also need _ssweight_ file if `[SSWeight]` section in _fix\_backbone\_coeff.data_ in on. This file is typically used to apply a secondary structure bias based on prediction. This file should contain two columns of float numbers; one line for each residue indicating a probability of the residue forming alpha-helix or beta-sheet. _GenSswight.py_ script from awsemmd/create\_project\_tools/ can be used to convert a prediction from JPRED online server (http://www.compbio.dundee.ac.uk/www-jpred/) to the desired format. The input file for _GenSswight.py_ should contain only one line with a prediction string.
+You may also need _ssweight_ file if `[SSWeight]` section in _fix\_backbone\_coeff.data_ in on. This file is typically used to apply a secondary structure bias based on a bioinformatic prediction. This file should contain two columns of float numbers; one line for each residue indicating a probability of the residue forming alpha-helix or beta-sheet. _GenSswight.py_ script from awsemmd/create\_project\_tools/ can be used to convert a prediction from JPRED online server (http://www.compbio.dundee.ac.uk/www-jpred/) to the desired format. The input file for _GenSswight.py_ should contain only one line with a prediction string.
 
-After obtaining all necessary parameter files you can use _lmp\_serial < your\_project.in_ command to run a LAMMPS-AWSEM-MD simulation.
+After obtaining all necessary parameter files you can use the _lmp\_serial < your\_project.in_ command to run a LAMMPS-AWSEM-MD simulation.
