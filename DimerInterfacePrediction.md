@@ -24,7 +24,7 @@ of the stride database entry into a file called ssweight.stride, then run
 
 list of files: 1cta.pdb, 1cta.in, 1cta.seq, data.1cta, fragsLAMW.mem.single
 
-> 2. Run the simulation.
+2. Run the simulation.
   * Separate two monomers from the bound complex. Use a strong force (k=2) to pull the monomers apart, equilibrium distance between the center of mass of each monomer d0=80 A. e.g., modify line 'fix 3' to:
 
 > fix 3 chainA\_CA spring couple chainB\_CA 2 0 0 0 80   ## k=2, d0=80
