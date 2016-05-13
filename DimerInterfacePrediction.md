@@ -2,7 +2,7 @@
 Starting with two monomers separated, gradually lower the temperature to search for the optimal binding configuration. The monomer structure is usually biased (not very rigidly) to the native monomer structure in the dimer using short range fragment potential with the native structure of the monomer (so-called single memory), a weak center-of-mass bias is added to encourage the monomers to come close to each other. All files mentioned below can be found in **trunk/examples/1CTA\_Dimer\_Binding**
 
 # Details #
-1. Prepare input files for binding simulations.
+### Prepare input files for binding simulations. ###
   * Generate input file 1cta.in:
 > Download the dimer structure of Troponin C site III (1CTA), copy it to 1cta.pdb, remove the water molecues, remove additional chains other than the two that will be simulated, then run:
 > > $ python $path/create\_project\_tools/PDBToCoordinates.py 1cta 1cta.coord  ## first argument '1cta' is the name of the pdb file. This script generate 1cta.coord
@@ -24,7 +24,7 @@ of the stride database entry into a file called ssweight.stride, then run
 
 list of files: 1cta.pdb, 1cta.in, 1cta.seq, data.1cta, fragsLAMW.mem.single
 
-2. Run the simulation.
+### Run the simulation. ###
   * Separate two monomers from the bound complex. Use a strong force (k=2) to pull the monomers apart, equilibrium distance between the center of mass of each monomer d0=80 A. e.g., modify line 'fix 3' to:
 
 > fix 3 chainA\_CA spring couple chainB\_CA 2 0 0 0 80   ## k=2, d0=80
