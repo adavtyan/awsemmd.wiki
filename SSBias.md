@@ -38,7 +38,7 @@ In general case _ssweight_ can have up to 12 columns. The first six will set a p
 
 ## Obtaining SS prediction and _ssweight_ file ##
 
-First you need to obtain an SS prediction using any appropriate software or an online server. For instance, you can use Jpred prediction server (http://www.compbio.dundee.ac.uk/www-jpred/), which takes a protein sequence as an input.
+First you need to obtain an SS prediction using an appropriate software, an online server, or some other way. For instance, you can use Jpred prediction server (http://www.compbio.dundee.ac.uk/www-jpred/), which takes a protein sequence as an input.
 
 After you run Jpred server with the desired sequence you should get to the Result page, which will offer you the prediction results in various of different formats. Choose _Simple HTML_ output, which should look like this.
 
