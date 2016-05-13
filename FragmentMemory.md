@@ -2,7 +2,7 @@
 
 # Introduction #
 
-AWSEM employs experimentally available knowledge of resolved structures to bias local in sequence interactions in a protein. One particular way to do this is to use short (with length of 9 or shorter) overlapping fragments called memories. Those memories can be chosen based on sequence similarity or any other desirable criterion such as existence of a known homologs. 
+AWSEM employs experimentally available knowledge of resolved structures to bias local in sequence interactions in a protein. One particular way to do this is to use short (with length of 9 or shorter) overlapping fragments called memories. Those memories can be chosen based on sequence similarity or any other desirable criterion such as existence of known homologues. 
 
 The corresponding energy term is called Fragment Memory. To include the Fragment Memory term in your simulations you will first need to generate a Fragment Library for each protein of interest.
 
