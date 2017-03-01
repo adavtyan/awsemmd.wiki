@@ -10,6 +10,7 @@
 
 ## Step by step guide ##
   * Download and unzip LAMMPS source code
+  * If not already included, add the MOLECULE package, by executing `make yes-molecule`
   * Copy all _.cpp_ and _.h_ file from awsemmd directory to LAMMPS\_DIR/src/
   * Go back to LAMMPS\_DIR/src/ directory and execute `make clean-all; make serial`
   * If everything goes well, you must find lmp\_serial executable in src directory.
