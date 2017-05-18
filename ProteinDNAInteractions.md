@@ -47,9 +47,9 @@ $ `./genConf.sh`
 
 `Time used: 00:00:00:00`
 
-`################################################################
-Pair coefficients for 3SPN.2 representation of B-DNA
-pair_coeff      1       1       3spn2   0.239006        4.500000
+`################################################################`
+`Pair coefficients for 3SPN.2 representation of B-DNA`
+`pair_coeff      1       1       3spn2   0.239006        4.500000`
 pair_coeff      2       2       3spn2   0.239006        6.200000
 pair_coeff      3       3       3spn2   0.239006        5.400000
 pair_coeff      4       4       3spn2   0.239006        7.100000
