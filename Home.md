@@ -24,7 +24,7 @@ http://lammps.sandia.gov/doc/Section_start.html#start_2
 
 
 The easiest way to generate a LAMMPS-AWSEM project is to do that using a pdb file which contains your structure of interest. You will need to have python and biopython installed on your computer.
-  * First of all go to awsemmd/create\_project\_tool/ and execute _install\_tools.sh_ script. This will copy all necessary scripts in /your\_home\_directory/opt/script/.
+  * First of all go to awsemmd/create\_project\_tools/ and execute _install\_tools.sh_ script. This will copy all necessary scripts in /your\_home\_directory/opt/script/.
   * Add /your\_home\_directory/opt/script/ to PATH variable (call _echo $PATH_ to make sure that you did it right)
   * Copy lmp\_serial and the pdb file to a same directory
   * From that directory call _PdbCoords2Lammps.sh pdb\_id project\_name_
