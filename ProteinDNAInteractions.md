@@ -3,7 +3,7 @@ AWSEM is a protein force field, originally designed for studying protein structu
 
 This tutorial will walk you through a step-by-step build of protein-DNA simulation. There are three steps: 1. Build DNA data file 2. Build protein data file 3. Merge them. You can download the tutorial package (fisDNA_example.tar.gz) from the example page: https://github.com/adavtyan/awsemmd/tree/amylometer/examples.
 
-Also, you will need to have _python_, _pylab_, and _Ruby_ installed on your computer in order to complete the tutorial.
+Also, you will need to have _python_, _pylab_, and _Ruby_ installed on your computer in order to complete the tutorial. For python-related packages, we recommend to install Anaconda https://www.continuum.io/downloads (choose **Python 2.7 version**), which offers a python scientific programming environment required for this tutorial, including _numpy_ and _scipy_ etc. In addition, _Ruby_ needs to be installed independently https://www.ruby-lang.org/en/downloads/.
 
 ## 1. Build DNA data file
 
