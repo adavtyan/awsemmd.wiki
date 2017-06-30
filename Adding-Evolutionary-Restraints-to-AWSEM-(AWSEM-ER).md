@@ -1,6 +1,6 @@
 ## Introduction
 
-This guide will walk you through adding evolutionary restraints to your AWSEM simulation.  The current implementation uses the AMH-Go term to add the restraints.  The idea is to add evolutionarily inferred contacts from a method like DCA, Gremlin, or RaptorX to the simulation.  The guide is broken down into three parts:
+This guide will walk you through adding evolutionary restraints to your AWSEM simulation.  This guide assumes you know the basics of running simulations with AWSEM already.  The current implementation uses the AMH-Go term to add the restraints.  The idea is to add evolutionarily inferred contacts from a method like DCA, Gremlin, or RaptorX to the simulation.  The guide is broken down into three parts:
 
 1. Obtain predicted contacts from a server such as Gremlin or RaptorX.
 2. Convert the predicted contacts to go_rnative*.dat files for AWSEM to read in.
@@ -26,7 +26,7 @@ Scripts to generate go_rnative files from predicted contacts are provided in the
 #### Script usage
 python RaptorXToGo_rnative.py predicted_contacts_file [probability_cutoff]
 
-python GremlinToGo_rnative.py predicted_contacts_file [probability_cutoff]
+python GremlinToGo_rnative.py predicted_contacts_file sequence_file [probability_cutoff]
 
 note: These scripts currently rely on the CACAmediandist.dat, CACBmediandist.dat, and CBCBmediandist.dat files.  These files are also provided in the create_project_tools folder of the amylometer branch.  Make sure these files are in the $PATH.
 
