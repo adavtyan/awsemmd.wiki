@@ -69,7 +69,7 @@ In the [AMH-Go] block, the first parameter is the scaling of this term relative 
 
 The amh-go.gamma file contains information about the strength of interactions between residues of different identities and sequence separation classes. The default file is consistent with those parameters used in the original study where the model was introduced and subsequent studies. The model is a "vanilla" model is the sense that the strength of interaction between residues does not depend on their identity. This can be easily changed by modifying the amhgo-gamma file, but that is beyond the immediate scope of this tutorial.
 
-We now need to generate the amh-go.gro file, which will be used to determine which residues are in contact in the native state. The file can be generated using:
+We now need to generate the amh-go.gro file, which will be used to determine which residues are in contact in the native state. Make sure that you renumber the PDB file that you will be using to generate the amh-go.gro file such that the first residue index is 1. Then, the file can be generated using:
 ```
 python /path/to/awsemmd/frag_mem_tools/Pdb2Gro.py 1ubqA amh-go.gro
 ```
