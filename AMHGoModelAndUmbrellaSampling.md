@@ -174,7 +174,7 @@ In this case KQBIAS should be replaced by a floating point number that dictates 
 
 ## Compute collective coordinates on the fly using compute functions ##
 
-AWSEM and LAMMPS can be used to compute some collective coordinates on-the-fly during the simulation using LAMMPS' [compute](http://lammps.sandia.gov/doc/compute.html) functionality. An example block of input code that computes several collective coordinates including a Q value, radius of gyration, contact Q, the number of total contacts, and the total potential energy, is given below:
+AWSEM and LAMMPS can be used to compute some collective coordinates on-the-fly during the simulation using LAMMPS' [compute](http://lammps.sandia.gov/doc/compute.html) functionality. An example block of input code that computes several collective coordinates including a Q value, radius of gyration, contact Q, the number of total contacts, and the total potential energy, is given below (replace SAMPLETIME with how often you want to output to the wham.dat file, e.g., 1000):
 ```
 # output wham.dat, a file with collective variables that can be used to compute pmfs
 compute     qw alpha_carbons qwolynes rnative.dat 2 0.15
