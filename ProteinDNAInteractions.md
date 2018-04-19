@@ -75,6 +75,8 @@ In principle, the DNA data file (*bdna_curv_conf.in*) and the set of DNA list fi
 
 $ `python gen_multi_dna_awsem_v2.py bdna_curv_conf.in in00_bond.list in00_angl.list in00_dihe.list 567 1 0 0 0 dna_premerge.data`
 
+Note that *567* refers to an offset for indexing DNA atoms in the list files.
+
 The output would be 
 
 1. *dna_premerge.data*
