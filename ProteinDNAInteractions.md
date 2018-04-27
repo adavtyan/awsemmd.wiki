@@ -33,8 +33,9 @@ Once it's done. We can proceed to look at the script file _genConf.sh_, which ru
 
 $ `cat dnaSeq.txt`
 
-`54
-AAATTTGTTTGAATTTTGAGCAAATTTAAATTTGTTTGAATTTTGAGCAAATTT`
+`54`
+
+`AAATTTGTTTGAATTTTGAGCAAATTTAAATTTGTTTGAATTTTGAGCAAATTT`
 
 Make the shell script executable by typing 
 
