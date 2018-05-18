@@ -35,6 +35,7 @@ To obtain your own database of structures with desirable resolution and maximum 
   * **Skip non-X-ray entries?** - must answer Yes
   * **Skip CA-only entries?** - must answer Yes
   * **How do you want to cull PDB?** - must answer By chains
+
 You can also download their pre-compiled lists and fasta files from the website.
 
 ## Running scripts ##
