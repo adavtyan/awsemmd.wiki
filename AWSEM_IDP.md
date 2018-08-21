@@ -129,4 +129,4 @@ Besides IDP-specific parameters, all the general setup and parameters in this ex
 
 * Current version of AWSEM-IDP is not compatible with most of other AWSEM branches, including AWSEM-membrane, AWSEM-electrostatic, AWSEM-DNA, etc. It should be only used within the standard AWSEM scope.
 
-* Like the standard AWSEM and any other branches, currently AWSEM-IDP can only run with serial version of LAMMPS. Trying to compile and run AWSEM-IDP with parallel LAMMPS (i.e. lmp_mpi) will result in failure in most cases, and does not guarantee reasonable speedup.
+* Like the standard AWSEM and any other branches, currently AWSEM-IDP can only run with serial version of LAMMPS. Trying to compile and run AWSEM-IDP with parallel LAMMPS (i.e. `lmp_mpi`) will result in failure in most cases, and does not guarantee reasonable speedup.
