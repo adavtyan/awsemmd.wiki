@@ -51,4 +51,4 @@ To run a simulation you will also need several parameter files. Most of those fi
 
 You may also need _ssweight_ file if `[SSWeight]` section in _fix\_backbone\_coeff.data_ in on. This file is typically used to apply a secondary structure bias based on a bioinformatic prediction. This file should contain two columns of float numbers; one line for each residue indicating a probability of the residue forming alpha-helix or beta-sheet. _GenSswight.py_ script from awsemmd/create\_project\_tools/ can be used to convert a prediction from JPRED online server (http://www.compbio.dundee.ac.uk/www-jpred/) to the desired format. The input file for _GenSswight.py_ should contain only one line with a prediction string.
 
-After obtaining all necessary parameter files you can use the _lmp\_serial < your\_project.in_ command to run a LAMMPS-AWSEM-MD simulation.
+After obtaining all necessary parameter files you can use the _lmp\_serial < your\_project.in_ command to run a LAMMPS-AWSEM-MD simulation. 
