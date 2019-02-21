@@ -4,9 +4,9 @@ AWSEM-MD is implemented in LAMMPS in a parallel manner using MPI (Message Passin
 
 To run the simulations in parallel and to get the most optimal performance several modifications are needed to the standard AWSEM-MD input file. See the [Getting started](https://github.com/adavtyan/awsemmd/wiki) page for instructions on how to setup a typical AWSEM-MD simulations. One of the files that is generated in the process is a `*.in` file that has the LAMMPS instructions for simulation setup. Make the following changes to this `*.in` file:
 
-1) Increase the neighbor skin to at least 16 by modifying the `neighbor` command, i.e.
+1) Increase the neighbor skin to 20 by modifying the `neighbor` command, i.e.
 
-`neighbor        16 bin`
+`neighbor        20 bin`
 
 This will make sure that all the necessary atoms are visible to each other. If the simulation crashes increase the neighbor skin further or check that your system is correctly constructed.
 
