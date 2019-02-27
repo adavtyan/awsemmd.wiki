@@ -10,9 +10,14 @@ To run the simulations in parallel and to get the most optimal performance sever
 
 This will make sure that all the necessary atoms are visible to each other. If the simulation crashes increase the neighbor skin further or check that your system is correctly constructed.
 
-2) Turn on the dynamic load balancing. This can be done in several ways (see the LAMMPS instructions on balance or fix balance commands), e.g.
+2) Turn on the dynamic load balancing. This can be done in several ways (see the LAMMPS instructions on balance or fix balance commands). For example, add one of the following segments to your input file:
 
 `fix             4 all balance 100 1.05 shift xyz 50 1.05`
+
+`comm_style tiled
+fix             4 all balance 100 1.1 rcb`
+
+The first option uses a brick-like partitioning of the x, y, and z directions, while in the latter case tiled partitioning is used.
 
 3) Optionally choose the processor grid based on your system geometry by including the `processors` command (see LAMMPS manual). This may be helpful for an asymmetric system or when the processor number you are using has large prime numbers in it. In those cases you can direct the resources where they are most necessary by explicitly specifying the number of processors in each dimension. E.g. `processors 3 2 4`. If the number of processors in any of the dimensions is 1, than the `fix balance` command should be modified accordingly to exclude that dimension.
 
