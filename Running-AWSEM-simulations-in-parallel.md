@@ -16,7 +16,7 @@ This will make sure that all the necessary atoms are visible to each other. If t
 
 ```
 comm_style tiled
-fix             4 all balance 100 1.1 rcb
+fix 4 all balance 100 1.1 rcb
 ```
 
 The first option uses a brick-like partitioning of the x, y, and z directions, while in the latter case tiled partitioning is used.
