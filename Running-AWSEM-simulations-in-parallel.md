@@ -17,7 +17,7 @@ fix             4 all balance 100 1.05 shift xyz 50 1.05
 ```
 
 ```
-comm_style tiled
+comm_style      tiled
 fix             4 all balance 100 1.1 rcb
 ```
 
