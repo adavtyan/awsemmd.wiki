@@ -12,7 +12,9 @@ This will make sure that all the necessary atoms are visible to each other. If t
 
 2) Turn on the dynamic load balancing. This can be done in several ways (see the LAMMPS instructions for [balance](https://lammps.sandia.gov/doc/balance.html) or [fix balance](https://lammps.sandia.gov/doc/fix_balance.html) commands). For example, add one of the following segments to your input file:
 
-`fix             4 all balance 100 1.05 shift xyz 50 1.05`
+```
+fix             4 all balance 100 1.05 shift xyz 50 1.05
+```
 
 ```
 comm_style tiled
