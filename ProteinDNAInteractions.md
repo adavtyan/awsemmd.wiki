@@ -1,4 +1,6 @@
 # Introduction
+Note: a newer version of the tools are available under tools/awsem_3spn2_HaoWu
+
 AWSEM is a protein force field, originally designed for studying protein structure prediction, folding dynamics, binding interface prediction, folding in membranes etc. Since the coarse-grained DNA model (3SPN.2) has been made available as part of the LAMMPS MD package, we build a protein-DNA hybrid simulation platform by implementing both the AWSEM and the 3SPN.2 into the LAMMPS.
 
 This tutorial will walk you through a step-by-step build of protein-DNA simulation. There are three steps: 1. Build DNA data file 2. Build protein data file 3. Merge them. You can download the tutorial package (fisDNA_example.tar.gz) from the example page: https://github.com/adavtyan/awsemmd/tree/master/examples.
