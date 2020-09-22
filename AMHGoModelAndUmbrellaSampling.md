@@ -71,7 +71,7 @@ The amh-go.gamma file contains information about the strength of interactions be
 
 We now need to generate the amh-go.gro file, which will be used to determine which residues are in contact in the native state. Make sure that you renumber the PDB file that you will be using to generate the amh-go.gro file such that the first residue index is 1. Then, the file can be generated using:
 ```
-python /path/to/awsemmd/frag_mem_tools/Pdb2Gro.py 1ubqA amh-go.gro
+python /path/to/awsemmd/tools/frag_mem_tools/Pdb2Gro.py 1ubqA amh-go.gro
 ```
 where, again, this assumes that you have a file called 1ubqA.pdb and creates a file callled amh-go.gro. The gro file contains the number of atoms, residue IDs, residue types, atom types, atom IDs, and x, y and z coordinates of the atoms.
 
@@ -192,8 +192,8 @@ fix         wham all print SAMPLETIME "${step}        ${qw} ${rg} ${qo} ${tc} ${
 ```
 In order to use these compute functions, it is necessary to prepare the rnative.dat and nativecoords.dat files. This can be done using:
 ```
-python /path/to/awsemmd/create_project_tools/GetCACADistancesFile.py 1ubqA rnative.dat
-python /path/to/awsemmd/create_project_tools/GetCACoordinatesFromPDB.py 1ubqA nativecoords.dat
+python /path/to/awsemmd/tools/create_project_tools/GetCACADistancesFile.py 1ubqA rnative.dat
+python /path/to/awsemmd/tools/create_project_tools/GetCACoordinatesFromPDB.py 1ubqA nativecoords.dat
 ```
 Note:Use GetCACADistanceFile\_multiChain.py for multi-chain simulation.
 The result of running a simulation with code like that above in the input file should be a file called wham.dat in the directory where the simulation was run.
