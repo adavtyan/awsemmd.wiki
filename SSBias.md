@@ -47,7 +47,7 @@ SISSRVKSKRIQLGLNQAELAQKVGTTQQSIEQLENGKTKRPRFLPELASALGVSVDWLLNGTSDSNVR
 -HHHHHHHHHHH----HHHHHHHH---HHHHHHHH------HHHHHHHHHHH------H----------
 ```
 
-Copy the prediction (second) line to a separate file and use _GenSswight.py_ script located in awsemmd/create\_project\_tools/ directory to convert it to the _ssweight_ file in the desired format.
+Copy the prediction (second) line to a separate file and use _GenSswight.py_ script located in awsemmd/tools/create\_project\_tools/ directory to convert it to the _ssweight_ file in the desired format.
 
 ## Turning SS Bias off ##
 ```
