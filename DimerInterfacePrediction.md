@@ -5,22 +5,22 @@ Starting with two monomers separated, gradually lower the temperature to search 
 ### Prepare input files for binding simulations. ###
   * Generate input file 1cta.in:
 > Download the dimer structure of Troponin C site III (1CTA), copy it to 1cta.pdb, remove the water molecues, remove additional chains other than the two that will be simulated, then run:
-> > $ python $path/create\_project\_tools/PDBToCoordinates.py 1cta 1cta.coord  ## first argument '1cta' is the name of the pdb file. This script generate 1cta.coord
-> > $ python $path/create\_project\_tools/CoordinatesToWorkLammpsDataFile.py 1cta.coord data.1cta -b
+> > $ python awsemmd/tools/create\_project\_tools/PDBToCoordinates.py 1cta 1cta.coord  ## first argument '1cta' is the name of the pdb file. This script generate 1cta.coord
+> > $ python awsemmd/tools/create\_project\_tools/CoordinatesToWorkLammpsDataFile.py 1cta.coord data.1cta -b
 
 > The three newly generated files are needed for simulations: 1cta.in  1cta.seq  data.1cta. Check to see if the number of residues in 1cta.seq match with that in 1cta.pdb. If not, go to the "Troubleshooting section" below for more details.
 
   * A weak long-range force is added to keep the two monomers in the mutual vicinity. Please note that two groups (chainA\_CA & chainB\_CA) are added to the 1cta.in file, and a new line "fix 3 chainA\_CA spring couple chainB\_CA 0.01(biasing strength k) 0 0 0 10(equilibrium biasing distance d0)" is used to add the biasing force.
 
   * Build fragment memory file: fragsLAMW.mem.single
-> > $ python $path/frag\_mem\_tools/Pdb2Gro.py 1cta 1ctaa.gro A   ### this will generate 1ctaa.gro using the chain A in pdb file 1cta.pdb.
+> > $ python awsemmd/tools/frag\_mem\_tools/Pdb2Gro.py 1cta 1ctaa.gro A   ### this will generate 1ctaa.gro using the chain A in pdb file 1cta.pdb.
 
 > Now we can use 1ctaa.gro as the single memory for both monomers. Create file fragsLAMW.mem.single.
 
   * Generate ssweight file
 > The ssweight file contains the secondary structure information for the monomer native state. It has N rows (N is the total number of residues) and two columns. One way to generate this file is to get the "plain" version (from http://webclu.bio.wzw.tum.de/cgi-bin/stride/db.py)
 of the stride database entry into a file called ssweight.stride, then run
-> > $ python $path/create\_project\_tools/stride2ssweight.py > ssweight
+> > $ python awsemmd/tools/create\_project\_tools/stride2ssweight.py > ssweight
 
 list of files: 1cta.pdb, 1cta.in, 1cta.seq, data.1cta, fragsLAMW.mem.single
 
