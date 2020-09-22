@@ -11,7 +11,7 @@ This document explains how to generate a Fragment Library based on the sequence 
 # Generating Fragment Library #
 
 ## What do you need ##
-  * Scripts from awsemmd/frag\_mem\_tools/ directory
+  * Scripts from awsemmd/tools/frag\_mem\_tools/ directory
   * Sequence of interest in FASTA format. Can contain multiple sequences
   * Protein database in BLASTable format and the conjugate FASTA file (see bellow)
   * psiblast executable ([ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/))
