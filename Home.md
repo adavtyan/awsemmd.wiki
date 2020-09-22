@@ -24,7 +24,7 @@ http://lammps.sandia.gov/doc/Section_start.html#start_2
 
 
 The easiest way to generate a LAMMPS-AWSEM project is to do that using a pdb file which contains your structure of interest. You will need to have python and biopython installed on your computer.
-  * First of all go to awsemmd/create\_project\_tools/ and execute _install\_tools.sh_ script. This will copy all necessary scripts in /your\_home\_directory/opt/script/.
+  * First of all go to awsemmd/tools/create\_project\_tools/ and execute _install\_tools.sh_ script. This will copy all necessary scripts in /your\_home\_directory/opt/script/.
   * Add /your\_home\_directory/opt/script/ to PATH variable (call _echo $PATH_ to make sure that you did it right)
   * Copy lmp\_serial and the pdb file to a same directory
   * From that directory call _PdbCoords2Lammps.sh pdb\_id project\_name_
@@ -49,6 +49,6 @@ To run a simulation you will also need several parameter files. Most of those fi
   * **amh-go.gamma** - example of gamma file used by AMH-Go term
   * **uniform.gamma, alpha.gamma** - sample gamma files for Fragment Memory term
 
-You may also need _ssweight_ file if `[SSWeight]` section in _fix\_backbone\_coeff.data_ in on. This file is typically used to apply a secondary structure bias based on a bioinformatic prediction. This file should contain two columns of float numbers; one line for each residue indicating a probability of the residue forming alpha-helix or beta-sheet. _GenSswight.py_ script from awsemmd/create\_project\_tools/ can be used to convert a prediction from JPRED online server (http://www.compbio.dundee.ac.uk/www-jpred/) to the desired format. The input file for _GenSswight.py_ should contain only one line with a prediction string.
+You may also need _ssweight_ file if `[SSWeight]` section in _fix\_backbone\_coeff.data_ in on. This file is typically used to apply a secondary structure bias based on a bioinformatic prediction. This file should contain two columns of float numbers; one line for each residue indicating a probability of the residue forming alpha-helix or beta-sheet. _GenSswight.py_ script from awsemmd/tools/create\_project\_tools/ can be used to convert a prediction from JPRED online server (http://www.compbio.dundee.ac.uk/www-jpred/) to the desired format. The input file for _GenSswight.py_ should contain only one line with a prediction string.
 
 After obtaining all necessary parameter files you can use the _lmp\_serial < your\_project.in_ command to run a LAMMPS-AWSEM-MD simulation. 
