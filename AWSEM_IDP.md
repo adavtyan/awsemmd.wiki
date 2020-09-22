@@ -35,7 +35,7 @@ Unlike the standard AWSEM, AWSEM-IDP relies on experimental structural ensemble 
 
 * All-atom simulations with explicit solvent can also be reliable fragment memory source. One should select appropriate force field to guarantee the accuracy of IDP simulation. [a99SB-disp](http://www.pnas.org/content/115/21/E4758) from DE Shaw Research or [Charmm36m](https://www.nature.com/articles/nmeth.4067) from Alex MacKerell lab should suffice. Effective enhanced-sampling methods, such as replica-exchange or [parallel continuous simulated tempering](https://aip.scitation.org/doi/abs/10.1063/1.4890038), should also be used for efficient sampling. Please refer to *[Wu, JPCB, 2018](https://pubs.acs.org/doi/10.1021/acs.jpcb.8b05791); [Lin, JMB 2018](https://www.sciencedirect.com/science/article/pii/S0022283618304066?via%3Dihub); [Chen, JPCB 2017](https://pubs.acs.org/doi/abs/10.1021/acs.jpcb.6b09347); [Chen, JPCB 2016;](https://pubs.acs.org/doi/abs/10.1021/acs.jpcb.6b02451)* for detailed description of using all-atom simulation for AWSEM.
 
-* After obtaining proper fragment memory structures, we convert all these .pdb structures to .gro file (GROMACS format) using `trunk/frag_mem_tools/Pdb2Gro.py`:
+* After obtaining proper fragment memory structures, we convert all these .pdb structures to .gro file (GROMACS format) using `awsemmd/tools/frag_mem_tools/Pdb2Gro.py`:
     ```
     for i in `seq 1 50`;
     do
