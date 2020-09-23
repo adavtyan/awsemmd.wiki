@@ -73,3 +73,5 @@ To include Fragment Memory term in your simulations
   * make sure you have the desired gamma file and a right strength for the term (the first parameter in the section, typically 0.02 in case of 20 memories per position)
 
 The difference between `[Fragment_Memory]` and `[Fragment_Memory_Table]` is that the latter one uses precomputed tables for routine energy and force computations and is much faster compared to `[Fragment_Memory]`. The last line under `[Fragment_Memory_Table]` sets the table range (`r0`, `rn`) and grid step (`dr`).
+
+Lastly, you will need to adjust the neighbor skin distance in the `*.in file` (see [here](https://lammps.sandia.gov/doc/neighbor.html) for reference). The Fragment Memory potential will typically have a larger cutoff than the rest of the terms. Thus, setting the `neighbor 24 bin` in the input file will be necessary for memories of length 9.
