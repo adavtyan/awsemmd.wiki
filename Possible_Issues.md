@@ -8,7 +8,7 @@ make[1]: *** [../lmp_serial] Error 1
 make: *** [serial] Error 2
 ```
 
-# [Issue #2]
+# [Issue #2] (https://code.google.com/p/awsemmd/issues/detail?id=#2) #
 
 In the most recent LAMMPS update, the following warning was added, which comes up during AWSEM simulations.
 
