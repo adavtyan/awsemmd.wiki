@@ -38,7 +38,9 @@ In general case _ssweight_ can have up to 12 columns. The first six will set a p
 
 ## Obtaining SS prediction and _ssweight_ file ##
 
-First you need to obtain an SS prediction using an appropriate software, an online server, or some other way. For instance, you can use Jpred prediction server (http://www.compbio.dundee.ac.uk/www-jpred/), which takes a protein sequence as an input.
+### Method 1: Using JPRED server ###
+
+First, you need to obtain an SS prediction using appropriate software, an online server, or some other way. For instance, you can use Jpred prediction server (http://www.compbio.dundee.ac.uk/www-jpred/), which takes a protein sequence as an input.
 
 After you run Jpred server with the desired sequence you should get to the Result page, which will offer you the prediction results in various of different formats. Choose _Simple HTML_ output, which should look like this.
 
@@ -48,6 +50,17 @@ SISSRVKSKRIQLGLNQAELAQKVGTTQQSIEQLENGKTKRPRFLPELASALGVSVDWLLNGTSDSNVR
 ```
 
 Copy the prediction (second) line to a separate file and use _GenSswight.py_ script located in awsemmd/tools/create\_project\_tools/ directory to convert it to the _ssweight_ file in the desired format.
+
+### Method 2: Using STRIDE (offline) ###
+
+For this method, you will need to download and install STRIDE ([http://webclu.bio.wzw.tum.de/stride/](http://webclu.bio.wzw.tum.de/stride/)). Also, make sure to add it to your PATH.
+
+Run SS prediction with STRIDE and convert to _ssweight_ format
+
+```
+stride *.pdb > ssweight.stride
+python ~/opt/script/stride2ssweight.py > ssweight
+```
 
 ## Turning SS Bias off ##
 ```
