@@ -15,7 +15,7 @@ You can choose to predict contacts from either of the following servers.
 2. Wait for the GREMLIN analysis to finish.  This typically takes under an hour but it depends on the protein size, the number of sequences, and the number of other jobs running.
 3. Once the GREMLIN analysis is complete, download the contact predictions.  The contact predictions are obtained via the "Text file of contact predictions" link.  This file will serve as input for the GremlinToGo_rnative.py script.
 
-#### RaptorX: [http://raptorx.uchicago.edu/ContactMap/](http://raptorx.uchicago.edu/ContactMap/) 
+#### RaptorX: [http://raptorx6.uchicago.edu/ContactMap/](http://raptorx6.uchicago.edu/ContactMap/) 
 1. Submit the target sequence in the "Sequence" box and your email, you don't need to select any of the other options.
 2. Wait for the RaptorX analysis to finish.  This typically takes under an hour but it depends on the protein size, the number of sequences, and the number of other jobs running.
 3. Once the RaptorX analysis is complete, download the contact predictions (contactmap.txt) from the email. This file will serve as input for the RaptorXToGo_rnative.py script.
